@@ -16969,23 +16969,19 @@ http://i.klikhost.com:8606/;
 
 
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Simpang Lima Semarang
-https://livepantau.semarangkota.go.id/60a2470e-dca8-4356-bb8a-5489e7bb0e15/video1_stream.m3u8
+#EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Jatingaleh
+https://livepantau.semarangkota.go.id/a01e65eb-1914-4632-be61-2a99eeca3f0a/video1_stream.m3u8
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Pucang Gading Semarang (barat)
-https://livepantau.semarangkota.go.id/6fc25748-f6d0-48e9-8c7b-b1489c1765af/video1_stream.m3u8
+#EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",simpanglima
+https://livepantau.semarangkota.go.id/9f531ee3-7d27-46b1-b145-44bc8e4faed7/video1_stream.m3u8
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Jatingaleh Semarang HD
-https://livepantau.semarangkota.go.id/01f3980b-ff90-4505-8876-a3083767973a/video1_stream.m3u8
+#EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",pucang gading
+https://livepantau.semarangkota.go.id/358cf196-d917-439d-bdca-62c5b4de1463/video1_stream.m3u8
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Jatingaleh Semarang HD2
-https://livepantau.semarangkota.go.id/5b09107f-81a6-4e14-b9b7-7712ef5aef7a/video1_stream.m3u8
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Tugumuda1
-https://livepantau.semarangkota.go.id/cad1b0a8-696f-419b-9da4-cea853304ce7/video1_stream.m3u8
+#EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",tugu muda
+https://livepantau.semarangkota.go.id/25f8519f-5f4a-423d-a855-5cd72fd8d7a6/video1_stream.m3u8
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Tugumuda2
-https://livepantau.semarangkota.go.id/a89ba74a-fdd9-4192-ae00-a99adea38932/video1_stream.m3u8
 
 <----------------------------------------------LOKAL Plat K------------------------------------------------------------------------->
 
@@ -17012,10 +17008,10 @@ https://ssg.streamingmurah.com:8886/mp3
 #EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Suara Pati
 https://radiosuarapati.patikab.go.id/live
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Alun-alun pati
+#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",CCTV Alun-alun pati
 https://streaming.patikab.go.id/memfs/b7b5a673-ec48-4dff-b842-918f639d0b4a_output_0.m3u8?session=REK3YH3t8gSxqjPNtUtym3
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Alun-alun pati
+#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",CCTV Alun-alun pati
 https://streaming.patikab.go.id/memfs/8eff05af-b414-41ef-b9fb-45102439095d_output_0.m3u8?session=49TxWxFLe2Q8GREzTLnNvF
 
 
@@ -17039,22 +17035,22 @@ https://onlineradiobox.com/id/lppl1059/?cs=id.lppl1059&played=1&lang=en
 https://r2.siar.us:8700/suarakudus
 
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Simpang matahari kudus
+#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",CCTV Simpang matahari kudus
 https://stream.kuduskab.go.id/memfs/a89d331c-ed5e-483f-b9f3-dc324e48d359_output_0.m3u8?session=EkSMG4UJQgr8bbWWsQXfGZ
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Simpang ngembal kudus
+#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",CCTV Simpang ngembal kudus
 https://stream.kuduskab.go.id/memfs/4ecf5ed5-7597-48df-a005-2a5840a947da_output_0.m3u8?session=Gkxj5EzK9n473VP4BeAUas
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Simpang barongan kudus
+#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",CCTV Simpang barongan kudus
 https://stream.kuduskab.go.id/memfs/8fc79897-03d6-443a-b3e6-0471e283d570_output_0.m3u8?session=ddGV9awc9jHBJZPY7f5qJv
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Simpang jember 2 kudus
+#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",CCTV Simpang jember 2 kudus
 https://stream.kuduskab.go.id/memfs/844eca36-2c0e-4ffa-b207-9dca5e4ab8fe_output_0.m3u8?session=627assK3pm8EaNmwkQ2mn8
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Simpang jember 1 kudus
+#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",CCTV Simpang jember 1 kudus
 https://stream.kuduskab.go.id/memfs/3a840b71-0834-4b7f-af12-79ce2288ddc9_output_0.m3u8?session=LEX6Dy8QFmzkdd2Yj6A29q
 
-#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Simpang jetak kudus
+#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",CCTV Simpang jetak kudus
 https://stream.kuduskab.go.id/memfs/8d4f74b4-28e2-409c-9593-525c3d594bc4_output_0.m3u8?session=CKSK3PJgQWmKQDPEKhLigy
 
 #EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",DCS FM Madiun
@@ -17065,6 +17061,19 @@ https://stream.swadesifm.com/radio/8030/radio.mp3
 
 #EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",R-Lisa FM Jepara
 https://a4.siar.us/listen/rlisafm/radio.mp3
+
+
+#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",CCTV Alun-alun Jepara
+https://cctv-jepara.lifemedia.id/live/rbra2logo.m3u8
+
+#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",CCTV Alun-alun Jepara
+https://cctv-jepara.lifemedia.id/live/alunalun2barulogo.m3u8
+
+#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",CCTV Masjid Agung Jepara
+https://cctv-jepara.lifemedia.id/live/masjidagunglogo.m3u8
+
+
+
 
 #EXTINF:-1 group-title="15. TV Lokal" tvg-logo="",🤍🤍🤍 Lokal Jateng (Ngapak) 🤍🤍🤍
 https://
