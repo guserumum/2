@@ -16222,6 +16222,9 @@ https://
 #EXTINF:-1  group-title="15. TV Lokal" tvg-logo="", 🤍🤍🤍 Suasana Rumahan Lokal🤍🤍🤍 
 https://
 
+#EXTINF:-1  tvg-id="" tvg-url="" group-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" tvg-logo="https://raw.githubusercontent.com/guserumum/1/refs/heads/main/100.jpg" group-title="15. TV Lokal",Thomson Fm Purwodadi
+http://i.klikhost.com:8054/;
+
 #EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Perempatan Wirosari (utara).mp4
 https://stream.dishub.grobogan.go.id/memfs/a37f820d-fbc3-41bb-ac1a-080295387382_output_0.m3u8?session=7QEpcGAtpfRALe8F6wpmaf
 
@@ -16236,7 +16239,7 @@ https://stream.dishub.grobogan.go.id/memfs/127a4f49-5242-4f9c-9a43-7ec234bc169c_
 https://stream.dishub.grobogan.go.id/memfs/84182d6a-3c73-45b4-be9e-181c50b85311_output_0.m3u8?session=mGwSogRspswKcohKAYX2TT
 
 
-#EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Perempatan Wirosari (ruko).mp4
+#EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Perempatan Wirosari (pasar).mp4
 https://stream.dishub.grobogan.go.id/memfs/56af296b-22bf-4fc0-a9be-1c4ea2a50e2f_output_0.m3u8?session=25kkZvpCmX8ULjAUSUjabK
 
 #EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Getasrejo
