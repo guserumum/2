@@ -16253,17 +16253,16 @@ https://stream.dishub.grobogan.go.id/memfs/78e8be4f-9897-4c44-b248-d3b5721e78ca_
 
 
 #EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Alun-Alun (selatan)
-https://stream.dishub.grobogan.go.id/memfs/deb97d9b-8f4c-4b84-8be3-3e5388a3a4fa_output_0.m3u8?session=4AEQWYTjXAa7SDtGDDyjnv
+https://stream.dishub.grobogan.go.id/memfs/deb97d9b-8f4c-4b84-8be3-3e5388a3a4fa_output_0.m3u8?session=nZxSqDNZFSYPLTqc4uS7u6
 
-#EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Alun-Alun (selatan)
-https://stream.dishub.grobogan.go.id/memfs/deb97d9b-8f4c-4b84-8be3-3e5388a3a4fa_output_0.m3u8?session=Mv9GJJPMFfDDPg7JMd3Auo
-
-#EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Alun-Alun (timur)
-https://stream.dishub.grobogan.go.id/memfs/01bc9e0b-8b80-4a9a-80d5-dcd856a36aaa_output_0.m3u8?session=ATgPVzDhGXpmBLsGHzoveV
+#EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Alun-Alun (selatan) no sesi
+https://stream.dishub.grobogan.go.id/memfs/deb97d9b-8f4c-4b84-8be3-3e5388a3a4fa_output_0.m3u8
 
 #EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Alun-Alun (timur)
-https://stream.dishub.grobogan.go.id/memfs/01bc9e0b-8b80-4a9a-80d5-dcd856a36aaa_output_0.m3u8?session=K7yE6xhfwqCeYMSJULASGd
+https://stream.dishub.grobogan.go.id/memfs/01bc9e0b-8b80-4a9a-80d5-dcd856a36aaa_output_0.m3u8?session=dzpFiMfUZch5rUNfmYmV36
 
+#EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Alun-Alun (timur) no sesi
+https://stream.dishub.grobogan.go.id/memfs/01bc9e0b-8b80-4a9a-80d5-dcd856a36aaa_output_0.m3u8
 
 #EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Alun-Alun (utara)
 https://stream.dishub.grobogan.go.id/memfs/00f24e82-2004-4806-9611-8fcfd211656c_output_0.m3u8?session=oE8J8oZBC7RbnE5ZnGoTTW
@@ -16279,13 +16278,13 @@ https://stream.dishub.grobogan.go.id/memfs/70baa804-425b-475f-b2ea-2cd0ffa886a4_
 
 
 #EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",ketapang (utara)
-https://stream.dishub.grobogan.go.id/memfs/f0e28d8f-b8be-4db7-b991-4dd5e7653f3f_output_0.m3u8?session=efqqTdAvsKevSzJs7tMgtd
+https://stream.dishub.grobogan.go.id/memfs/f0e28d8f-b8be-4db7-b991-4dd5e7653f3f_output_0.m3u8?session=fhhRjysm7QDdeEWYb3fmZ5
 
 #EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",ketapang (barat)
-https://stream.dishub.grobogan.go.id/memfs/c5844f2a-bee2-4701-8268-1e617524276b_output_0.m3u8?session=hfPj28zUbebAFA2z7FVsj6
+https://stream.dishub.grobogan.go.id/memfs/c5844f2a-bee2-4701-8268-1e617524276b_output_0.m3u8?session=QDHWtjAvV4eDRprtgWHUZo
 
 #EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",ketapang (selatan)
-https://stream.dishub.grobogan.go.id/memfs/7f9b1997-cbc6-496e-8fa0-2fe5da39eee9_output_0.m3u8?session=HPd6x7F8BMkdPitcFoKU5B
+https://stream.dishub.grobogan.go.id/memfs/7f9b1997-cbc6-496e-8fa0-2fe5da39eee9_output_0.m3u8?session=beN9z6LmEnW47vw4atbVCs
 
 #EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Jatingaleh
 https://livepantau.semarangkota.go.id/72ec9e52-d1e3-4372-8b9a-915e397b9b3b/video1_stream.m3u8
