@@ -16287,10 +16287,7 @@ https://stream.dishub.grobogan.go.id/memfs/c5844f2a-bee2-4701-8268-1e617524276b_
 https://stream.dishub.grobogan.go.id/memfs/7f9b1997-cbc6-496e-8fa0-2fe5da39eee9_output_0.m3u8?session=beN9z6LmEnW47vw4atbVCs
 
 #EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",Jatingaleh
-https://livepantau.semarangkota.go.id/b701bbe5-f0c6-4aa2-be91-e9034144b941/video1_stream.m3u8
-
-#EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",simpanglima
-https://livepantau.semarangkota.go.id/9f531ee3-7d27-46b1-b145-44bc8e4faed7/video1_stream.m3u8
+https://livepantau.semarangkota.go.id/2ce4226b-a538-42b0-8d1d-a7d243a876c8/video1_stream.m3u8
 
 #EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",pucang gading
 https://livepantau.semarangkota.go.id/cae75ce7-bbef-40ca-b0a0-f8e5c80d99b4/video1_stream.m3u8
@@ -16301,6 +16298,9 @@ https://livepantau.semarangkota.go.id/e289a4c8-5a46-4c7d-9618-b9af1acba513/video
 
 #EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",tugu muda2
 https://livepantau.semarangkota.go.id/234971ef-a929-4587-a39c-c15cb002e886/video1_stream.m3u8
+
+#EXTINF:-1  group-title="15. TV Lokal" tvg-logo="",simpanglima (off)
+https://livepantau.semarangkota.go.id/9f531ee3-7d27-46b1-b145-44bc8e4faed7/video1_stream.m3u8
 
 <----------------------------------------------lokal campur------------------------------------------------------------------------->
 
